@@ -1,0 +1,23 @@
+[ExifTool]      ExifToolVersion                 : 13.55
+[System]        FileName                        : practice.pdf
+[System]        Directory                       : /home/kali/week4-evidence
+[System]        FileSize                        : 1543 bytes
+[System]        FileModifyDate                  : 2026:12:01 00:25:20-05:00
+[System]        FileAccessDate                  : 2026:12:01 00:25:29-05:00
+[System]        FileInodeChangeDate             : 2026:12:01 00:25:20-05:00
+[System]        FilePermissions                 : -rw-rw-r--
+[File]          FileType                        : PDF
+[File]          FileTypeExtension               : pdf
+[File]          MIMEType                        : application/pdf
+[PDF]           PDFVersion                      : 1.3
+[PDF]           Linearized                      : No
+[PDF]           Author                          : Training Analyst
+[PDF]           CreateDate                      : 2026:12:01 00:25:20-05:00
+[PDF]           Creator                         : anonymous
+[PDF]           ModifyDate                      : 2026:12:01 00:25:20-05:00
+[PDF]           Producer                        : ReportLab PDF Library - (opensource)
+[PDF]           Subject                         : Week 4 - Synthetic Training
+[PDF]           Title                           : Security Metadata Practice
+[PDF]           Trapped                         : False
+[PDF]           PageMode                        : UseNone
+[PDF]           PageCount                       : 1

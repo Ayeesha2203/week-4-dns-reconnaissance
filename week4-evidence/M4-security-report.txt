@@ -1,0 +1,44 @@
+WEEK 4 - SECURITY ASSESSMENT REPORT
+Target: Mediroza General Hospital
+Assessment status: Findings described in supplied project brief
+Verification: Not independently performed against the live target
+
+1. Username Enumeration
+Severity: Medium
+Risk: Login responses may reveal whether usernames exist.
+Remediation: Use generic authentication error messages.
+
+2. SQL Injection
+Severity: Critical (as classified in project brief)
+Risk: Improperly handled database input may compromise application data.
+Remediation: Use parameterized queries and input validation.
+
+3. Patient Document Access Control
+Severity: High (as classified in project brief)
+Risk: Inadequate authorization may expose confidential documents.
+Remediation: Enforce server-side authorization for every document request.
+
+4. Weak PDF Passwords
+Severity: High (as classified in project brief)
+Risk: Weak document passwords may allow unauthorized access.
+Remediation: Use strong, unique passwords and appropriate encryption.
+
+5. Metadata Exposure
+Severity: Medium (as classified in project brief)
+Risk: Document metadata may reveal internal information.
+Remediation: Remove unnecessary metadata before publication.
+
+6. Directory Listing
+Severity: Critical (as classified in project brief)
+Risk: Public directory listings may expose unintended files.
+Remediation: Disable directory indexing and restrict access.
+
+7. Backup File Exposure
+Severity: Critical (as classified in project brief)
+Risk: Publicly accessible backups may expose sensitive information.
+Remediation: Store backups outside the web root with strict access controls.
+
+IMPORTANT:
+These are findings specified in the supplied project brief.
+They are not independently verified findings from a live assessment.
+No real patient or employee records were accessed or collected.

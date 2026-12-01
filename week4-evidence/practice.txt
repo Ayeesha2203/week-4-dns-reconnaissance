@@ -1,0 +1,7 @@
+MEDIROZA SECURITY TRAINING - FICTIONAL DATA
+
+Document: Security Metadata Practice
+Author: Training Analyst
+Project: Week 4
+Classification: Synthetic Training Document
+Purpose: Demonstrate PDF metadata inspection.
